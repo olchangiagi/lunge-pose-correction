@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Dataset
+data/
+dataset/
+datasets/
+images/
+frames/
+json/
+*.zip
+
+# AI Hub raw files
+Training/
+Validation/
+원천데이터/
+라벨링데이터/
+
+# Model weights
+*.pt
+*.pth
+*.pkl
+*.onnx
+*.h5
+
+# Results and cache
+runs/
+outputs/
+logs/
+.cache/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
